@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+
+# Ambiente virtual
+.venv/
+
+# SQLite (mantém academia.db versionado se quiser; ignora arquivos temporários)
+*.db-shm
+*.db-wal
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+Thumbs.db
+Desktop.ini
+
+# Exportações geradas pelo usuário (PDFs de treino, etc.)
+*.pdf
